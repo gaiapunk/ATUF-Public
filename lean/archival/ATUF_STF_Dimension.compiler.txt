@@ -1,0 +1,3 @@
+'ATUF.STFDimension.traceMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.STFDimension.cartesian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.STFDimension.finrank_octupole' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,46 @@
+{
+  "exact_sympy": {
+    "weighted_cycle": true,
+    "trace_rank": 3,
+    "reconstruction_rank": 7,
+    "frobenius_gram": "[[4, 0, 0, 3, 0, 0, 0], [0, 6, 0, 0, 0, 3, 0], [0, 0, 4, 0, 0, 0, 1], [3, 0, 0, 6, 0, 0, 0], [0, 0, 0, 0, 6, 0, 0], [0, 3, 0, 0, 0, 4, 0], [0, 0, 1, 0, 0, 0, 4]]",
+    "constraint_data_kinetic_identity": true
+  },
+  "numerical_linear_algebra": {
+    "trials": 1000,
+    "fourier_shift_error": 1.368948607880476e-15,
+    "weighted_cycle_max_error": 5.578801654593729e-16,
+    "state_transfer_max_error": 0.0,
+    "CHSH_max_error": 4.440892098500626e-16,
+    "partial_transpose_max_error": 1.1102230246251565e-16
+  },
+  "xi": {
+    "dps": 45,
+    "p1": "0.0231049931154189707889338104303390140033817604",
+    "p2": "0.0000371725992852696861648662624717405784536508897",
+    "p3": "0.000000144173931400973279695381556094820907036883009",
+    "r2": "0.0696323806096908694918244157068877628375368683",
+    "r3": "0.0116887807041757756361282192757008409420142307",
+    "preliminary_lower_bound": "0.153736336869731847666264661109816711927561937",
+    "sharp_minimum": "0.184839944923351766311470483442712112027054083",
+    "w_second_zero": "0.184839944923351766311470483442712112027054083",
+    "sample_min": 0.18483994492335176,
+    "sample_points": 151,
+    "interval_certified": false
+  },
+  "coherence_example": {
+    "normalized_delta": 4,
+    "riemann": 0.6348582263965628,
+    "integer": 0.30692726805339327,
+    "lower_bound": 0.5728914367501445,
+    "bell_riemann": 2.3690039827939415
+  },
+  "timing": {
+    "L": 1,
+    "step_duration": 1,
+    "cycle_duration": 7,
+    "saturating_shift": 3,
+    "phase_difference": 24.0,
+    "constant": 0.4897959183673469
+  }
+}

@@ -1,0 +1,6 @@
+'ATUF.AdditionalChecks.displacement' does not depend on any axioms
+'ATUF.AdditionalChecks.displacement_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.AdditionalChecks.displacement_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.AdditionalChecks.displacement_attained' depends on axioms: [propext]
+'ATUF.AdditionalChecks.kinetic_cancellation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.AdditionalChecks.obstruction_sign' depends on axioms: [propext, Classical.choice, Quot.sound]

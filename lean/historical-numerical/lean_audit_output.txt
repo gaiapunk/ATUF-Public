@@ -1,0 +1,10 @@
+PASS GF(8) multiplicative orbit [1,2,4,3,6,7,5,1], zero fixed, 512 triples
+PASS weighted shift over seven independent complex symbols
+PASS gate order exactly 7; invariant subspace dimension 2
+PASS 49 Fourier transition equalities and 49 orthogonality tests in Q[z]/Phi_7
+PASS STF trace/reconstruction exact ranks; coordinate metric is not identity
+STF Gram matrix: [[4, 0, 0, 3, 0, 0, 0], [0, 6, 0, 0, 0, 3, 0], [0, 0, 4, 0, 0, 0, 1], [3, 0, 0, 6, 0, 0, 0], [0, 0, 0, 0, 6, 0, 0], [0, 3, 0, 0, 0, 4, 0], [0, 0, 1, 0, 0, 0, 4]]
+PASS reciprocal transfer inverse and isometry on C^14
+PASS transition error expansion: 1 - 4*epsilon**2 + 19*epsilon**4/3 + O(epsilon**6)
+PASS 124 exact finite-cutoff coherence and squared Bell regression cases
+LIMITATION: these are independent algebra calculations, not Lean compiler results.

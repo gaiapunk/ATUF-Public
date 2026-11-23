@@ -1,0 +1,8 @@
+'ATUF.Spectral.staticMoment_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Spectral.static_matching_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Spectral.required_contact_negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Spectral.inverse_at_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Spectral.counterterm_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Spectral.imaginary_axis_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Spectral.no_imaginary_axis_pole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Spectral.scalar_bracket_density' depends on axioms: [propext, Classical.choice, Quot.sound]

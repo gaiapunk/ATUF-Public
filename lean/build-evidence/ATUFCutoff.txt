@@ -1,0 +1,7 @@
+ℹ [1923/1923] Built ATUFCutoff
+info: ././././ATUFCutoff.lean:107:0: 'ATUF.Cutoff.factor_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUFCutoff.lean:108:0: 'ATUF.Cutoff.finite_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUFCutoff.lean:109:0: 'ATUF.Cutoff.quadratic_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUFCutoff.lean:110:0: 'ATUF.Cutoff.finite_no_uniform_stiffness' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUFCutoff.lean:112:0: 'ATUF.Cutoff.cutoff_fails_every_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully.

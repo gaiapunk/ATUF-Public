@@ -1,0 +1,11 @@
+T^3 product metric; D=0 analytically; H/sqrt(q) residual tested.
+scalar n=1024 max|H/sqrt(q)|=3.997e-15 direct=-49.18493804156620 reduced=-49.18493804156621 difference=7.105e-15
+quadratic-tensor n=1024 max|H/sqrt(q)|=3.997e-15 direct=127.99864013650078 reduced=127.99864013650084 difference=5.684e-14
+scalar n=2048 max|H/sqrt(q)|=4.219e-15 direct=-49.18493804156621 reduced=-49.18493804156621 difference=0.000e+00
+quadratic-tensor n=2048 max|H/sqrt(q)|=4.108e-15 direct=127.99864013650078 reduced=127.99864013650084 difference=5.684e-14
+scalar n=4096 max|H/sqrt(q)|=4.219e-15 direct=-49.18493804156622 reduced=-49.18493804156621 difference=7.105e-15
+quadratic-tensor n=4096 max|H/sqrt(q)|=4.219e-15 direct=127.99864013650078 reduced=127.99864013650084 difference=5.684e-14
+xi-legendre n=  32 max|H/sqrt(q)|=3.997e-15 direct=364.23131205307044 reduced=364.23131207068838 difference=1.762e-08
+xi-legendre n=  64 max|H/sqrt(q)|=3.997e-15 direct=364.23124648595501 reduced=364.23124648595513 difference=1.137e-13
+xi-legendre n= 128 max|H/sqrt(q)|=3.997e-15 direct=364.23124648649269 reduced=364.23124648649281 difference=1.137e-13
+All constraint and independent bracket comparison assertions passed.
