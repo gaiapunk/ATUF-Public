@@ -21,6 +21,10 @@ The response is unchanged under `χ ↦ 1/χ`, with its minimum at the balance p
 - [Lean verification](https://atuf-explorer.toughlute16.chatgpt.site/lean.html)
 - [Sources](https://atuf-explorer.toughlute16.chatgpt.site/sources.html)
 
+## ATUF theory thread record
+
+[Research record for ATUF 1–5](research/ATUF-Theory-Threads.md) · Source coverage, bounded arithmetic checks, and links to the released proofs.
+
 ## Reproduce the formal checks
 
 Open the [verification instructions](lean/README.md) and run from the `lean/` directory: `sh verify-lean.sh` with `elan`, Git, and network access for the initial dependency installation. The bundle includes 34 Lean modules, the pinned toolchain and dependencies, and build and axiom-audit records that distinguish fresh compilation from replay.
