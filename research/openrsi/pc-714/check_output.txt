@@ -1,0 +1,167 @@
+PC-714 project verification. OpenRSI has no official checker for this problem.
+Cloud run UTC 2026-12-02T21:49:08Z
+Four candidate modules start without local build outputs; pinned dependency build outputs are available.
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Lake version 5.0.0-6caaee8 (Lean version 4.19.0)
+Python 3.12.14
+
++ lake --no-cache build
+✔ [2344/2348] Built ATUF_PC714Jet
+✔ [2345/2348] Built ATUF_PC714Correlation
+✔ [2346/2348] Built ATUF_PC714Time
+✔ [2347/2348] Built ATUF_PC714
+Build completed successfully.
+
++ lake --no-cache build +ATUF_PC714
+Build completed successfully.
+
+Dependency checkouts
+package	pinned SHA	checkout SHA
+mathlib	c44e0c8ee63ca166450922a373c7409c5d26b00b	c44e0c8ee63ca166450922a373c7409c5d26b00b
+plausible	77e08eddc486491d7b9e470926b3dbe50319451a	77e08eddc486491d7b9e470926b3dbe50319451a
+LeanSearchClient	25078369972d295301f5a1e53c3e5850cf6d9d4c	25078369972d295301f5a1e53c3e5850cf6d9d4c
+importGraph	e6a9f0f5ee3ccf7443a0070f92b62f8db12ae82b	e6a9f0f5ee3ccf7443a0070f92b62f8db12ae82b
+proofwidgets	c4919189477c3221e6a204008998b0d724f49904	c4919189477c3221e6a204008998b0d724f49904
+aesop	5d50b08dedd7d69b3d9b3176e0d58a23af228884	5d50b08dedd7d69b3d9b3176e0d58a23af228884
+Qq	fa4f7f15d97591a9cf3aa7724ba371c7fc6dda02	fa4f7f15d97591a9cf3aa7724ba371c7fc6dda02
+batteries	f5d04a9c4973d401c8c92500711518f7c656f034	f5d04a9c4973d401c8c92500711518f7c656f034
+Cli	02dbd02bc00ec4916e99b04b2245b30200e200d0	02dbd02bc00ec4916e99b04b2245b30200e200d0
+
++ lake env lean --stdin
+theorem ATUF.PC714.periodic_layered_covariance_split : ∀ {ν : ℝ},
+  0 < ν →
+    ∀ {aPlus bPlus daPlus dbPlus aMinus bMinus daMinus dbMinus : ℝ → ℝ → ℝ → ℝ},
+      ATUF.PC714.IsLayeredSolutionAtZero 1 ν aPlus bPlus →
+        ATUF.PC714.IsLayeredSolutionAtZero (-1) ν aMinus bMinus →
+          ATUF.PC714.HasContinuousTimeDerivative aPlus daPlus →
+            ATUF.PC714.HasContinuousTimeDerivative bPlus dbPlus →
+              ATUF.PC714.HasContinuousTimeDerivative aMinus daMinus →
+                ATUF.PC714.HasContinuousTimeDerivative bMinus dbMinus →
+                  (∀ (hx hz : ℝ),
+                      ATUF.PC714.covariance (aPlus 0) (bPlus 0) hx hz =
+                        ATUF.PC714.covariance (aMinus 0) (bMinus 0) hx hz) ∧
+                    HasDerivWithinAt (fun t => ATUF.PC714.covarianceTrace (aPlus t) (bPlus t) 0 Real.pi) (2 * ν + 1)
+                        (Set.Ici 0) 0 ∧
+                      HasDerivWithinAt (fun t => ATUF.PC714.covarianceTrace (aMinus t) (bMinus t) 0 Real.pi) (2 * ν - 1)
+                        (Set.Ici 0) 0 :=
+fun {ν} _hν {aPlus bPlus daPlus dbPlus aMinus bMinus daMinus dbMinus} plus minus haPlus hbPlus haMinus hbMinus =>
+  ⟨fun hx hz =>
+    funext fun i =>
+      funext fun j =>
+        Eq.mpr
+          (id
+            (congrArg
+              (fun _a =>
+                ATUF.PC714.covariance _a (bPlus 0) hx hz i j = ATUF.PC714.covariance (aMinus 0) (bMinus 0) hx hz i j)
+              plus.initial_A))
+          (Eq.mpr
+            (id
+              (congrArg
+                (fun _a =>
+                  ATUF.PC714.covariance ATUF.PC714.initialA _a hx hz i j =
+                    ATUF.PC714.covariance (aMinus 0) (bMinus 0) hx hz i j)
+                plus.initial_B))
+            (Eq.mpr
+              (id
+                (congrArg
+                  (fun _a =>
+                    ATUF.PC714.covariance ATUF.PC714.initialA (ATUF.PC714.initialB 1) hx hz i j =
+                      ATUF.PC714.covariance _a (bMinus 0) hx hz i j)
+                  minus.initial_A))
+              (Eq.mpr
+                (id
+                  (congrArg
+                    (fun _a =>
+                      ATUF.PC714.covariance ATUF.PC714.initialA (ATUF.PC714.initialB 1) hx hz i j =
+                        ATUF.PC714.covariance ATUF.PC714.initialA _a hx hz i j)
+                    minus.initial_B))
+                (Eq.mpr
+                  (id
+                    (congrArg
+                      (fun _a => _a = ATUF.PC714.covariance ATUF.PC714.initialA (ATUF.PC714.initialB (-1)) hx hz i j)
+                      (ATUF.PC714.periodic_initial_covariance 1 hx hz (Or.inl rfl) i j)))
+                  (Eq.mpr
+                    (id
+                      (congrArg (fun _a => (if i = j then ATUF.PC714.initialCovarianceDiagonal hx hz i else 0) = _a)
+                        (ATUF.PC714.periodic_initial_covariance (-1) hx hz (Or.inr rfl) i j)))
+                    (Eq.refl (if i = j then ATUF.PC714.initialCovarianceDiagonal hx hz i else 0))))))),
+    ⟨Eq.mpr
+        (id
+          (congrArg
+            (fun _a =>
+              HasDerivWithinAt (fun t => ATUF.PC714.covarianceTrace (aPlus t) (bPlus t) 0 Real.pi) _a (Set.Ici 0) 0)
+            (Eq.symm (ATUF.PC714.periodic_trace_variation_split ν).left)))
+        (ATUF.PC714.periodic_hasDerivWithinAt_trace plus haPlus hbPlus 0 Real.pi),
+      Eq.mpr
+        (id
+          (congrArg
+            (fun _a =>
+              HasDerivWithinAt (fun t => ATUF.PC714.covarianceTrace (aMinus t) (bMinus t) 0 Real.pi) _a (Set.Ici 0) 0)
+            (Eq.symm (ATUF.PC714.periodic_trace_variation_split ν).right)))
+        (ATUF.PC714.periodic_hasDerivWithinAt_trace minus haMinus hbMinus 0 Real.pi)⟩⟩
+'ATUF.PC714.torusAverage_eq_three_dimensional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.PC714.correlation_sineMode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.PC714.hasDerivWithinAt_correlation_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.PC714.periodic_initial_means' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.PC714.periodic_initial_covariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.PC714.periodic_initial_trace_variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.PC714.periodic_layered_covariance_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+All seven declarations use only the audited standard axioms.
+
++ python3 -I review-periodic-fourier.py
+Advection part of dC/dt at t=0, sign +1
+  Entries are lists of (wavevector, cosine coefficient).
+  xx []
+  xy []
+  xz []
+  yx []
+  yy [((1, 0, 0), '1/2'), ((1, 0, 1), '-1/2')]
+  yz []
+  zx []
+  zy []
+  zz []
+  d(tr C)/dt at h=(0,0,pi): 2*nu + 1
+Advection part of dC/dt at t=0, sign -1
+  Entries are lists of (wavevector, cosine coefficient).
+  xx []
+  xy []
+  xz []
+  yx []
+  yy [((1, 0, 0), '-1/2'), ((1, 0, 1), '1/2')]
+  yz []
+  zx []
+  zy []
+  zz []
+  d(tr C)/dt at h=(0,0,pi): 2*nu - 1
+C at t=0 for both signs and every separation
+  Entries are lists of (wavevector, cosine coefficient).
+  xx [((0, 0, 1), '1/2')]
+  xy []
+  xz []
+  yx []
+  yy [((1, 0, 0), '1/2'), ((1, 0, 1), '1/2')]
+  yz []
+  zx []
+  zy []
+  zz []
+Coefficient of nu in dC/dt at t=0 for both signs
+  Entries are lists of (wavevector, cosine coefficient).
+  xx [((0, 0, 1), '-1')]
+  xy []
+  xz []
+  yx []
+  yy [((1, 0, 0), '-1'), ((1, 0, 1), '-2')]
+  yz []
+  zx []
+  zy []
+  zz []
+All exact Fourier tensor and phase assertions passed.
+
++ python3 -I review-isotropic.py
+SymPy 1.14.0
+Sphere integral minus F(r) for r > 0: 0
+F(0) from the integral: 1/3
+Longitudinal derivative gap series: r**2/30 - r**4/280 + r**6/6480 + O(r**8)
+Limit of gap/r**2 as r -> 0+: 1/30
+u_minus(X) + u_plus(X + (pi, 0, pi)): [0, 0, 0]
+Enstrophy derivative gap from the periodic trace: -1/2
