@@ -1,0 +1,17 @@
+61d7390fcdf5c2c17dd7a241a5dd42ad5dd8ea2d5e0bb528f17a5c2cfb972b7f  /workspace/scratch/pc25-official-run.3R5yv5/public-review-draft/Solution.lean
++ bwrap --unshare-user --unshare-pid --unshare-net --ro-bind / / --dev /dev --proc /proc --tmpfs /tmp --tmpfs /run --dir /run/user --tmpfs /opt --ro-bind /workspace/scratch/pc25-official-run.3R5yv5/runtime /opt/lean-env --ro-bind /dev/shm/pc25-mathlib-artifacts.J8Cl3d /opt/lean-env/spill --bind /workspace/scratch/pc25-official-run.3R5yv5/public-review-draft /workspace/scratch/pc25-official-run.3R5yv5/public-review-draft --chdir /workspace/scratch/pc25-official-run.3R5yv5/public-review-draft --setenv ELAN_HOME /opt/lean-env/elan --setenv PATH /opt/lean-env/elan/toolchains/leanprover--lean4---v4.35.0/bin:/usr/bin:/bin -- /usr/bin/stdbuf -oL -eL lake env lean -DwarningAsError=true Solution.lean
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+'ATUF.PC25.isotropicKernelDensity_eq_radialMomentum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.PC25.isotropicKernelPressure_eq_radialMomentum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.PC25.densityMomentKernel_finite_of_radialMomentum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsCommons.PC000025.official_moments_eq_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsCommons.PC000025.official_density_kernel_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicsCommons.PC000025.isotropic_compactness_lt_half_of_normalized_moments' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'isotropic_compactness_lt_half' depends on axioms: [propext, Classical.choice, Quot.sound]
