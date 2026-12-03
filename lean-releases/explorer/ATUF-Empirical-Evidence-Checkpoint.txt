@@ -1,0 +1,32 @@
+# ATUF evidence checkpoint
+
+Captured November 24, 2026, at 3:37:27 a.m. Pacific Standard Time (2026-11-24T11:37:27Z). The companion SHA-256 digest identifies this record's exact bytes. The recorded clock time is a project timestamp.
+
+## Research originator's contributions
+
+- Proposed the threefold geometric union and asked that classical geometry and ATUF's geometric construction be compared on the same observables.
+- Chose Voyager 1 as the observational test case and called for separate treatment of magnetic shear and spectral or quantum effects.
+- Asked that solar photons be modeled as a distinct source and that relativistic propagation enter any proposed photon test.
+- Identified the question of scale dependence, including when one geometric contribution may dominate another and whether apparent cutoffs reflect the model, the instrument, or the physical system.
+- Required empirical checks, explicit numerical bounds, and Lean verification with a clear record of the assumptions.
+
+## Empirical evidence from Voyager 1
+
+Burlaga, Ness and Stone reported that the field magnitude rose from about 0.2 to about 0.4 nT across repeated boundary passages in 2012, with no significant direction change at those crossings. The published magnitudes give a ratio of about 2. Magnetic pressure is proportional to the squared field magnitude, so these reported values imply a magnetic-pressure ratio of about 4. This is a comparison of published measurements. It provides a benchmark for a model of the crossings and does not estimate a field-shear gradient from a single trajectory. [Magnetometer study](https://doi.org/10.1126/science.1235451).
+
+Gurnett and colleagues reported locally generated electron plasma oscillations near 2.6 kHz on April 9, 2013. The classical plasma-frequency relation gives nₑ ≈ (2600 / 8980)² ≈ 0.084 cm⁻³, consistent with the published result of about 0.08 cm⁻³. This is a plasma-wave measurement. A solar-photon test would require a separate spectral dataset, a calibrated propagation model and an instrument response. [Plasma-wave study](https://doi.org/10.1126/science.1241681).
+
+These calculations use published summary values. They do not include a fresh fit to the raw telemetry. For a time-resolved follow-up, the [NASA SPDF processed 48-second Voyager 1 magnetometer product](https://doi.org/10.48322/4mw8-9e42) spans the 2012 event.
+
+## What the threefold construction establishes
+
+The flat torus supplies the cycle-length geometry Q. Integer pairs supply arithmetic winding multiplicities through gcd(m,n). The heat-weighted quotient assembles those ingredients into a scale-dependent observable. At the dimensionless heat parameter β = 0.3, the normalized mean log winding strictly decreases with pure shear magnitude and strictly increases with rectangular log-stretch magnitude on the common interval [0, 0.02]. The calculation bounds all omitted lattice terms. Lean checked existence of a common neighborhood. The explicit radius is certified by the separate exact-rational calculation.
+
+Three kinds of scale appear here. The factor exp(−βQ) attenuates longer cycles smoothly as βQ grows. The lattice box used in the certificate is a computational truncation with a bounded tail. The radius 0.02 is a sufficient range in deformation coordinates. Voyager's boundary passages and observed plasma frequency are physical measurements in other units. A predictive bridge would have to assign the geometric variables and β to measurable plasma or photon quantities, propagate calibration and timing uncertainty, and beat a classical baseline on held-out observations. The available results leave that bridge undetermined.
+
+## Reproducibility
+
+- Radius certificate and tail derivation: `ATUF_Winding_Radius_Certificate.py`.
+- Lean proof of a common neighborhood: `ATUF_Winding_Uniform_Saddle.lean`, theorem `ATUF.Winding.square_torus_winding_uniform_saddle`.
+- Certificate SHA-256: `17403d936dd240feb3e29775c3c23bdf7d425e9c5cc17a4778f7b27173a7b4f1`.
+- Lean source SHA-256: `4175cd25d53ed5de8d6998f565777d88963f867ded6c3079a34f8b5b076f5007`.

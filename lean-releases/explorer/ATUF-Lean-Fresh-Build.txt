@@ -1,0 +1,322 @@
+ATUF fresh pinned Lean source build
+
+Compiled successfully: 24/24 modules
+Original repository snapshot: 20/20
+Later repository additions: 2/2
+Standalone research modules: 2/2
+Embedded axiom results: 114
+Axioms printed: Classical.choice, Quot.sound, propext
+Compiler warnings: 11 (Lean linter and style diagnostics)
+Additional axioms, failed modules, skipped modules: 0
+See AUDITED-SOURCE-SHA256.txt for the exact 24 Lean source hashes.
+
+ATUF source compilation and embedded axiom audit
+Started (UTC): 2026-11-23T04:16:09+00:00
+Pinned toolchain: leanprover/lean4:v4.19.0
+Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Dependency checkout revisions verified against lake-manifest.json:
+mathlib c44e0c8ee63ca166450922a373c7409c5d26b00b
+plausible 77e08eddc486491d7b9e470926b3dbe50319451a
+LeanSearchClient 25078369972d295301f5a1e53c3e5850cf6d9d4c
+importGraph e6a9f0f5ee3ccf7443a0070f92b62f8db12ae82b
+proofwidgets c4919189477c3221e6a204008998b0d724f49904
+aesop 5d50b08dedd7d69b3d9b3176e0d58a23af228884
+Qq fa4f7f15d97591a9cf3aa7724ba371c7fc6dda02
+batteries f5d04a9c4973d401c8c92500711518f7c656f034
+Cli 02dbd02bc00ec4916e99b04b2245b30200e200d0
+
+Corpus: all .lean files in the ATUF repository working tree outside dot directories.
+ATUF imports resolve to objects compiled from the isolated source snapshot.
+Pinned external dependency objects are drawn from the existing package cache.
+Up to two independent modules compile concurrently, with one Lean thread per module.
+The embedded axiom directives identify the specific audited declarations.
+
+Source modules: 20
+Dependency order and status:
+PASS ATUF_Accretion.lean
+PASS ATUF_Curvature.lean
+PASS ATUF_EntireSpectrum.lean
+PASS ATUF_Gaussian.lean
+PASS ATUF_GravityResponse.lean
+PASS ATUF_Horizon.lean
+PASS ATUF_InfiniteSpectrum.lean
+PASS ATUF_NonlinearObservable.lean
+PASS ATUF_Phase_891_Lean_Checkpoint.lean
+PASS ATUF_QuantumSector.lean
+PASS ATUF_Reciprocal.lean
+PASS ATUF_Spectral.lean
+PASS ATUF_SpectrumRecovery.lean
+PASS ATUF_TraceReconstruction.lean
+PASS ATUF_XiBridge.lean
+PASS ATUF_FiniteSamples.lean
+PASS ATUF_InfiniteMultiplicity.lean
+PASS ATUF_Metric.lean
+PASS ATUF.lean
+PASS ATUF_RecoveryFromLog.lean
+
+Compiled successfully: 20/20
+Failed: 0; Skipped: 0; Compiler warnings: 11
+Embedded #print axioms results: 97/97
+Axioms printed: Classical.choice, Quot.sound, propext
+sorryAx in the audit output: absent
+Proof-hole or explicit axiom token matches in sources: none
+Overall status: PASS
+
+
+--- ATUF_Accretion.lean ---
+Command: lean -j 1 -o objects/ATUF_Accretion.olean ATUF_Accretion.lean
+ATUF_Accretion.lean:138:6: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'ATUF.Accretion.profileDefect_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Accretion.central_cubic_cancellation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Accretion.profileDefect_mean_local_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Accretion.profileDefect_abs_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Accretion.flux_cubic_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Accretion.nonnegative_flux_cubic_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiler exit: 0
+
+--- ATUF_Curvature.lean ---
+Command: lean -j 1 -o objects/ATUF_Curvature.olean ATUF_Curvature.lean
+'ATUF.Curvature.polynomial_majorant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Curvature.curvature_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Curvature.curvature_stability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Curvature.normalized_curvature_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Curvature.equality_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Curvature.dimensionful_curvature_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Curvature.strictly_below_ceiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Curvature.central_dimensionful_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiler exit: 0
+
+--- ATUF_EntireSpectrum.lean ---
+Command: lean -j 1 -o objects/ATUF_EntireSpectrum.olean ATUF_EntireSpectrum.lean
+'ATUF.EntireSpectrum.locallyUniform_response' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.EntireSpectrum.differentiable_response' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.EntireSpectrum.response_eq_of_frequently_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.EntireSpectrum.response_eq_of_real_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiler exit: 0
+
+--- ATUF_Gaussian.lean ---
+Command: lean -j 1 -o objects/ATUF_Gaussian.olean ATUF_Gaussian.lean
+ATUF_Gaussian.lean:110:15: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+ATUF_Gaussian.lean:109:62: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+ATUF_Gaussian.lean:111:29: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+ATUF_Gaussian.lean:110:15: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+'ATUF.Gaussian.slope_sharp_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Gaussian.radial_slope_eq_neg_mul_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Gaussian.finite_slope_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Gaussian.continuous_mixture_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Gaussian.mean_density_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiler exit: 0
+
+--- ATUF_GravityResponse.lean ---
+Command: lean -j 1 -o objects/ATUF_GravityResponse.olean ATUF_GravityResponse.lean
+'ATUF.GravityResponse.normalizedTraceSlope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.GravityResponse.stationaryTraceSlope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.GravityResponse.calibratedPotentialDerivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.GravityResponse.calibratedSlopeAtOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.GravityResponse.traceMassCalibration' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.GravityResponse.responseEqOnOfCalibratedPotentialEqOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.GravityResponse.calibratedPotential_rescale' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiler exit: 0
+
+--- ATUF_Horizon.lean ---
+Command: lean -j 1 -o objects/ATUF_Horizon.olean ATUF_Horizon.lean
+'ATUF.Horizon.horizon_radius_ge_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Horizon.turning_radius_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Horizon.outward_radial_acceleration' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiler exit: 0
+
+--- ATUF_InfiniteSpectrum.lean ---
+Command: lean -j 1 -o objects/ATUF_InfiniteSpectrum.olean ATUF_InfiniteSpectrum.lean
+'ATUF.InfiniteSpectrum.response_multipliable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.InfiniteSpectrum.response_eq_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.InfiniteSpectrum.range_eq_of_response_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.InfiniteSpectrum.exp_logResponse_eq_response' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiler exit: 0
+
+--- ATUF_NonlinearObservable.lean ---
+Command: lean -j 1 -o objects/ATUF_NonlinearObservable.olean ATUF_NonlinearObservable.lean
+'ATUF.NonlinearObservable.splitResponse_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.NonlinearObservable.splitResponse_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.NonlinearObservable.factorLog_slope_at_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.NonlinearObservable.splitResponse_same_slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.NonlinearObservable.factorLog_curvature_at_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.NonlinearObservable.splitResponse_curvature_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.NonlinearObservable.factorLog_logscale_stiffness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.NonlinearObservable.splitResponse_logscale_stiffness_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ATUF.NonlinearObservable.unit_scale_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.NonlinearObservable.calibrated_potential_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.NonlinearObservable.calibrated_trace_discriminator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.NonlinearObservable.calibrated_ricci_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiler exit: 0
+
+--- ATUF_Phase_891_Lean_Checkpoint.lean ---
+Command: lean -j 1 -o objects/ATUF_Phase_891_Lean_Checkpoint.olean ATUF_Phase_891_Lean_Checkpoint.lean
+ATUF_Phase_891_Lean_Checkpoint.lean:99:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'ATUF.normalized_curvature_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.central_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.static_curvature_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.reciprocal_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiler exit: 0
+
+--- ATUF_QuantumSector.lean ---
+Command: lean -j 1 -o objects/ATUF_QuantumSector.olean ATUF_QuantumSector.lean
+'ATUF.QuantumSector.evolution_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.QuantumSector.evolution_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.QuantumSector.evolution_adjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.QuantumSector.evolution_unitary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.QuantumSector.evolution_inner_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.QuantumSector.compressed_isHermitian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.QuantumSector.compressed_commutes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.QuantumSector.compressed_preserves_sector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.QuantumSector.no_nonzero_scalar_commutator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.QuantumSector.calibratedFrequency_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.QuantumSector.occupationEnergy_strictMono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.QuantumSector.oscillatorHamiltonian_isHermitian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.QuantumSector.calibratedOscillator_preserves_inner_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Compiler exit: 0
+
+--- ATUF_Reciprocal.lean ---
+Command: lean -j 1 -o objects/ATUF_Reciprocal.olean ATUF_Reciprocal.lean
+ATUF_Reciprocal.lean:36:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+ATUF_Reciprocal.lean:44:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+ATUF_Reciprocal.lean:209:25: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'ATUF.Reciprocal.ratio_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Reciprocal.finiteRatio_gt_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Reciprocal.finitePotential_min_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Reciprocal.core_scale_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Reciprocal.central_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiler exit: 0
+
+--- ATUF_Spectral.lean ---
+Command: lean -j 1 -o objects/ATUF_Spectral.olean ATUF_Spectral.lean
+Compiler exit: 0
+
+--- ATUF_SpectrumRecovery.lean ---
+Command: lean -j 1 -o objects/ATUF_SpectrumRecovery.olean ATUF_SpectrumRecovery.lean
+ATUF_SpectrumRecovery.lean:34:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+ATUF_SpectrumRecovery.lean:62:2: warning: try 'simp at hh' instead of 'simpa using hh'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+'ATUF.SpectrumWeight.normalizedWeight_strictMonoOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.SpectrumWeight.normalizedWeight_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.SpectrumWeight.product_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.SpectrumWeight.eval_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.SpectrumWeight.spectrum_eq_of_infinite_eval_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiler exit: 0
+
+--- ATUF_TraceReconstruction.lean ---
+Command: lean -j 1 -o objects/ATUF_TraceReconstruction.olean ATUF_TraceReconstruction.lean
+'ATUF.TraceReconstruction.traceForce_integratingFactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.TraceReconstruction.potential_eqOn_of_traceForce_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiler exit: 0
+
+--- ATUF_XiBridge.lean ---
+Command: lean -j 1 -o objects/ATUF_XiBridge.olean ATUF_XiBridge.lean
+'ATUF.XiBridge.spectralProduct_multipliable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.XiBridge.spectralProduct_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.XiBridge.reciprocalKernel_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.XiBridge.reciprocalKernel_eq_normalizedProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.XiBridge.normalizedProduct_lt_spectralProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.XiBridge.canonicalFactors_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.XiBridge.reciprocalKernel_eq_xiQuotient_of_paired' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiler exit: 0
+
+--- ATUF_FiniteSamples.lean ---
+Command: lean -j 1 -o objects/ATUF_FiniteSamples.olean ATUF_FiniteSamples.lean
+'ATUF.FiniteSamples.product_degree_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.FiniteSamples.product_eval_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.FiniteSamples.spectrum_eq_of_finite_samples' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiler exit: 0
+
+--- ATUF_InfiniteMultiplicity.lean ---
+Command: lean -j 1 -o objects/ATUF_InfiniteMultiplicity.olean ATUF_InfiniteMultiplicity.lean
+'ATUF.InfiniteMultiplicity.finite_fiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.InfiniteMultiplicity.spectrumProduct_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.InfiniteMultiplicity.spectrumProduct_erase_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.InfiniteMultiplicity.spectrumProduct_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.InfiniteMultiplicity.multiplicity_eq_of_response_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.InfiniteMultiplicity.multiplicity_eq_of_entire_response_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ATUF.InfiniteMultiplicity.multiplicity_eq_of_real_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiler exit: 0
+
+--- ATUF_Metric.lean ---
+Command: lean -j 1 -o objects/ATUF_Metric.olean ATUF_Metric.lean
+'ATUF.Metric.spherical_curvature_interface' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiler exit: 0
+
+--- ATUF.lean ---
+Command: lean -j 1 -o objects/ATUF.olean ATUF.lean
+Compiler exit: 0
+
+--- ATUF_RecoveryFromLog.lean ---
+Command: lean -j 1 -o objects/ATUF_RecoveryFromLog.olean ATUF_RecoveryFromLog.lean
+'ATUF.RecoveryFromLog.logResponse_multiplicity_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiler exit: 0
+
+ATUF supplemental source compilation and embedded axiom audit
+Snapshot extension (UTC): 2026-11-23T04:36:47Z
+Two modules were added to the working tree after the original 20-module snapshot.
+Local imports use the freshly compiled objects from the passing original build.
+
+ATUF_CalibratedScale.lean
+Command (from source/): lean -j 1 -o ../objects/ATUF_CalibratedScale.olean ATUF_CalibratedScale.lean
+'ATUF.CalibratedScale.responseScale_covers_positive_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Compiler exit: 0
+
+ATUF_TraceSpectrum.lean
+Command (from source/): lean -j 1 -o ../objects/ATUF_TraceSpectrum.olean ATUF_TraceSpectrum.lean
+'ATUF.TraceSpectrum.multiplicity_eq_of_calibrated_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.TraceSpectrum.multiplicity_eq_of_cosh_calibrated_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Compiler exit: 0
+
+Compiled successfully: 2/2
+
+ATUF standalone source compilation and embedded axiom audit
+Snapshot extension (UTC): 2026-11-23T04:36:46Z
+These modules were compiled from the isolated snapshot against the same pinned package checkouts.
+The files have no local ATUF imports.
+
+ATUF_HamiltonianBound.lean
+Command (from source/): lean -j 1 -o ../objects/ATUF_HamiltonianBound.olean ATUF_HamiltonianBound.lean
+'ATUF.HamiltonianBound.first_level_gap_requires_larger_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.HamiltonianBound.no_exact_match_under_first_level_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ATUF.HamiltonianBound.finite_level_count_sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.HamiltonianBound.count_remainder_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.HamiltonianBound.no_count_match_of_unbounded_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.HamiltonianBound.no_count_match_of_count_sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Compiler exit: 0
+
+ATUF_ModularSector.lean
+Command (from source/): lean -j 1 -o ../objects/ATUF_ModularSector.olean ATUF_ModularSector.lean
+'ATUF.ModularSector.gram_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.ModularSector.gram_rectangular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.ModularSector.gram_cycleT' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.ModularSector.gram_cycleS' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.ModularSector.gramAdj_mul_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.ModularSector.gramTangent_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.ModularSector.gramTangent_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.ModularSector.square_rebase_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Compiler exit: 0
+
+Compiled successfully: 2/2

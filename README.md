@@ -29,6 +29,8 @@ The response is unchanged under `χ ↦ 1/χ`, with its minimum at the balance p
 
 Open the [verification instructions](lean/README.md) and run from the `lean/` directory: `sh verify-lean.sh` with `elan`, Git, and network access for the initial dependency installation. The bundle includes 34 Lean modules, the pinned toolchain and dependencies, and build and axiom-audit records that distinguish fresh compilation from replay.
 
+The Explorer release mirror includes the complete Master archive, its separate Theory and Empirical packages, historical proofs, and compiler records. The browsable Empirical workspace includes the Voyager weak-field model, Voyager benchmark calculations, and the square-torus winding certificate. [Explorer release mirror](lean-releases/explorer/) · [Empirical sources](lean-empirical/)
+
 ## License
 
 The ATUF source and accompanying documentation in this repository are licensed under the [MIT License](LICENSE). Third-party dependencies such as Lean and Mathlib are not included; they retain their own licenses.

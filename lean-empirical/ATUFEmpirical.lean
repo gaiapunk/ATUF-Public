@@ -1,0 +1,9 @@
+import ATUF_Heliosphere
+import ATUF_SolarSystem
+import ATUF_Voyager_WeakField
+import ATUF_Winding_Uniform_Saddle
+import ATUF_Winding_Radius_Transfer
+
+#print axioms ATUF.Winding.square_torus_winding_uniform_saddle
+#print axioms ATUF.Winding.explicit_radius_strictMono_quotient
+#print axioms ATUF.Winding.even_taylor_radius_bounds

@@ -1,0 +1,249 @@
+Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Verified mathlib at c44e0c8ee63ca166450922a373c7409c5d26b00b.
+Verified plausible at 77e08eddc486491d7b9e470926b3dbe50319451a.
+Verified LeanSearchClient at 25078369972d295301f5a1e53c3e5850cf6d9d4c.
+Verified importGraph at e6a9f0f5ee3ccf7443a0070f92b62f8db12ae82b.
+Verified proofwidgets at c4919189477c3221e6a204008998b0d724f49904.
+Verified aesop at 5d50b08dedd7d69b3d9b3176e0d58a23af228884.
+Verified Qq at fa4f7f15d97591a9cf3aa7724ba371c7fc6dda02.
+Verified batteries at f5d04a9c4973d401c8c92500711518f7c656f034.
+Verified Cli at 02dbd02bc00ec4916e99b04b2245b30200e200d0.
+Running the Lake build. Compiler log: .lake/verify-lean.E6Fj5x
+ℹ [863/965] Replayed ATUF_Curvature
+info: ././././ATUF_Curvature.lean:133:0: 'ATUF.Curvature.polynomial_majorant' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_Curvature.lean:134:0: 'ATUF.Curvature.curvature_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_Curvature.lean:135:0: 'ATUF.Curvature.curvature_stability' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_Curvature.lean:136:0: 'ATUF.Curvature.normalized_curvature_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_Curvature.lean:137:0: 'ATUF.Curvature.equality_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_Curvature.lean:138:0: 'ATUF.Curvature.dimensionful_curvature_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_Curvature.lean:139:0: 'ATUF.Curvature.strictly_below_ceiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_Curvature.lean:140:0: 'ATUF.Curvature.central_dimensionful_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2225/2245] Replayed ATUF_Reciprocal
+info: ././././ATUF_Reciprocal.lean:244:0: 'ATUF.Reciprocal.ratio_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_Reciprocal.lean:245:0: 'ATUF.Reciprocal.finiteRatio_gt_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_Reciprocal.lean:246:0: 'ATUF.Reciprocal.finitePotential_min_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_Reciprocal.lean:247:0: 'ATUF.Reciprocal.core_scale_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_Reciprocal.lean:248:0: 'ATUF.Reciprocal.central_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2226/2245] Replayed ATUF_Horizon
+info: ././././ATUF_Horizon.lean:161:0: 'ATUF.Horizon.horizon_radius_ge_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_Horizon.lean:162:0: 'ATUF.Horizon.turning_radius_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_Horizon.lean:163:0: 'ATUF.Horizon.outward_radial_acceleration' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2227/2245] Replayed ATUF_Accretion
+info: ././././ATUF_Accretion.lean:166:0: 'ATUF.Accretion.profileDefect_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_Accretion.lean:167:0: 'ATUF.Accretion.central_cubic_cancellation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_Accretion.lean:168:0: 'ATUF.Accretion.profileDefect_mean_local_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_Accretion.lean:169:0: 'ATUF.Accretion.profileDefect_abs_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_Accretion.lean:170:0: 'ATUF.Accretion.flux_cubic_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_Accretion.lean:171:0: 'ATUF.Accretion.nonnegative_flux_cubic_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2242/2442] Replayed ATUF_Gaussian
+info: ././././ATUF_Gaussian.lean:241:0: 'ATUF.Gaussian.slope_sharp_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_Gaussian.lean:242:0: 'ATUF.Gaussian.radial_slope_eq_neg_mul_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_Gaussian.lean:243:0: 'ATUF.Gaussian.finite_slope_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_Gaussian.lean:244:0: 'ATUF.Gaussian.continuous_mixture_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_Gaussian.lean:245:0: 'ATUF.Gaussian.mean_density_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6658/6687] Replayed ATUFResponse
+info: ././././ATUFResponse.lean:147:0: 'ATUF.Response.StiffLaw.secant' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUFResponse.lean:148:0: 'ATUF.Response.StiffLaw.increasing' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUFResponse.lean:149:0: 'ATUF.Response.StiffLaw.onto' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUFResponse.lean:150:0: 'ATUF.Response.StiffLaw.force_strain' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUFResponse.lean:151:0: 'ATUF.Response.StiffLaw.unique_strain' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUFResponse.lean:152:0: 'ATUF.Response.StiffLaw.strain_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUFResponse.lean:153:0: 'ATUF.Response.StiffLaw.dual_maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUFResponse.lean:154:0: 'ATUF.Response.StiffLaw.dual_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUFResponse.lean:155:0: 'ATUF.Response.StiffLaw.action_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUFResponse.lean:156:0: 'ATUF.Response.StiffLaw.action_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUFResponse.lean:157:0: 'ATUF.Response.StiffLaw.curvature_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUFResponse.lean:158:0: 'ATUF.Response.bath_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUFResponse.lean:159:0: 'ATUF.Response.bath_relaxed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUFResponse.lean:160:0: 'ATUF.Response.bath_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUFResponse.lean:161:0: 'ATUF.Response.absorption' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUFResponse.lean:162:0: 'ATUF.Response.passive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUFResponse.lean:163:0: 'ATUF.Response.zero_static' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUFResponse.lean:164:0: 'ATUF.Response.same_absorption' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6659/6687] Replayed ATUFSpectral
+info: ././././ATUFSpectral.lean:65:0: 'ATUF.Spectral.staticMoment_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUFSpectral.lean:66:0: 'ATUF.Spectral.static_matching_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUFSpectral.lean:67:0: 'ATUF.Spectral.required_contact_negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUFSpectral.lean:68:0: 'ATUF.Spectral.inverse_at_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUFSpectral.lean:69:0: 'ATUF.Spectral.counterterm_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUFSpectral.lean:70:0: 'ATUF.Spectral.imaginary_axis_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUFSpectral.lean:71:0: 'ATUF.Spectral.no_imaginary_axis_pole' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUFSpectral.lean:72:0: 'ATUF.Spectral.scalar_bracket_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6660/6687] Replayed ATUFCutoff
+info: ././././ATUFCutoff.lean:107:0: 'ATUF.Cutoff.factor_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUFCutoff.lean:108:0: 'ATUF.Cutoff.finite_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUFCutoff.lean:109:0: 'ATUF.Cutoff.quadratic_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUFCutoff.lean:110:0: 'ATUF.Cutoff.finite_no_uniform_stiffness' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUFCutoff.lean:112:0: 'ATUF.Cutoff.cutoff_fails_every_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6661/6687] Replayed ATUF_CalibratedScale
+info: ././././ATUF_CalibratedScale.lean:30:0: 'ATUF.CalibratedScale.responseScale_covers_positive_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6662/6687] Replayed ATUF_EntireSpectrum
+info: ././././ATUF_EntireSpectrum.lean:93:0: 'ATUF.EntireSpectrum.locallyUniform_response' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_EntireSpectrum.lean:94:0: 'ATUF.EntireSpectrum.differentiable_response' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_EntireSpectrum.lean:95:0: 'ATUF.EntireSpectrum.response_eq_of_frequently_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_EntireSpectrum.lean:96:0: 'ATUF.EntireSpectrum.response_eq_of_real_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6663/6687] Replayed ATUF_SpectrumRecovery
+info: ././././ATUF_SpectrumRecovery.lean:102:0: 'ATUF.SpectrumWeight.normalizedWeight_strictMonoOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_SpectrumRecovery.lean:103:0: 'ATUF.SpectrumWeight.normalizedWeight_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_SpectrumRecovery.lean:104:0: 'ATUF.SpectrumWeight.product_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_SpectrumRecovery.lean:105:0: 'ATUF.SpectrumWeight.eval_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_SpectrumRecovery.lean:106:0: 'ATUF.SpectrumWeight.spectrum_eq_of_infinite_eval_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6664/6687] Replayed ATUF_FiniteSamples
+info: ././././ATUF_FiniteSamples.lean:57:0: 'ATUF.FiniteSamples.product_degree_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_FiniteSamples.lean:58:0: 'ATUF.FiniteSamples.product_eval_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_FiniteSamples.lean:59:0: 'ATUF.FiniteSamples.spectrum_eq_of_finite_samples' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6665/6687] Replayed ATUF_InfiniteSpectrum
+info: ././././ATUF_InfiniteSpectrum.lean:64:0: 'ATUF.InfiniteSpectrum.response_multipliable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_InfiniteSpectrum.lean:65:0: 'ATUF.InfiniteSpectrum.response_eq_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_InfiniteSpectrum.lean:66:0: 'ATUF.InfiniteSpectrum.range_eq_of_response_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_InfiniteSpectrum.lean:67:0: 'ATUF.InfiniteSpectrum.exp_logResponse_eq_response' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6666/6687] Replayed ATUF_InfiniteMultiplicity
+info: ././././ATUF_InfiniteMultiplicity.lean:146:0: 'ATUF.InfiniteMultiplicity.finite_fiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_InfiniteMultiplicity.lean:147:0: 'ATUF.InfiniteMultiplicity.spectrumProduct_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_InfiniteMultiplicity.lean:148:0: 'ATUF.InfiniteMultiplicity.spectrumProduct_erase_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_InfiniteMultiplicity.lean:149:0: 'ATUF.InfiniteMultiplicity.spectrumProduct_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_InfiniteMultiplicity.lean:150:0: 'ATUF.InfiniteMultiplicity.multiplicity_eq_of_response_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_InfiniteMultiplicity.lean:151:0: 'ATUF.InfiniteMultiplicity.multiplicity_eq_of_entire_response_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ././././ATUF_InfiniteMultiplicity.lean:152:0: 'ATUF.InfiniteMultiplicity.multiplicity_eq_of_real_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6667/6687] Replayed ATUF_FractalExtension
+info: ././././ATUF_FractalExtension.lean:183:0: 'ATUF.FractalExtension.word_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_FractalExtension.lean:184:0: 'ATUF.FractalExtension.word_likelihood_factorization' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_FractalExtension.lean:185:0: 'ATUF.FractalExtension.word_likelihood_normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_FractalExtension.lean:186:0: 'ATUF.FractalExtension.equal_branch_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_FractalExtension.lean:187:0: 'ATUF.FractalExtension.depth_partition_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_FractalExtension.lean:188:0: 'ATUF.FractalExtension.depth_partition_at_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_FractalExtension.lean:189:0: 'ATUF.FractalExtension.depth_one_branching' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_FractalExtension.lean:190:0: 'ATUF.FractalExtension.tilted_depth_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_FractalExtension.lean:191:0: 'ATUF.FractalExtension.paired_depth_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_FractalExtension.lean:192:0: 'ATUF.FractalExtension.paired_depth_recovers_reciprocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_FractalExtension.lean:193:0: 'ATUF.FractalExtension.separable_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_FractalExtension.lean:194:0: 'ATUF.FractalExtension.independent_variance_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_FractalExtension.lean:195:0: 'ATUF.FractalExtension.finite_log_partition_variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6668/6687] Replayed ATUF_GravityResponse
+info: ././././ATUF_GravityResponse.lean:93:0: 'ATUF.GravityResponse.normalizedTraceSlope' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_GravityResponse.lean:94:0: 'ATUF.GravityResponse.stationaryTraceSlope' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_GravityResponse.lean:95:0: 'ATUF.GravityResponse.calibratedPotentialDerivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_GravityResponse.lean:96:0: 'ATUF.GravityResponse.calibratedSlopeAtOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_GravityResponse.lean:97:0: 'ATUF.GravityResponse.traceMassCalibration' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_GravityResponse.lean:98:0: 'ATUF.GravityResponse.responseEqOnOfCalibratedPotentialEqOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_GravityResponse.lean:99:0: 'ATUF.GravityResponse.calibratedPotential_rescale' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6669/6687] Replayed ATUF_HamiltonianBound
+info: ././././ATUF_HamiltonianBound.lean:114:0: 'ATUF.HamiltonianBound.first_level_gap_requires_larger_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_HamiltonianBound.lean:115:0: 'ATUF.HamiltonianBound.no_exact_match_under_first_level_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ././././ATUF_HamiltonianBound.lean:116:0: 'ATUF.HamiltonianBound.finite_level_count_sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_HamiltonianBound.lean:117:0: 'ATUF.HamiltonianBound.count_remainder_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_HamiltonianBound.lean:118:0: 'ATUF.HamiltonianBound.no_count_match_of_unbounded_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_HamiltonianBound.lean:119:0: 'ATUF.HamiltonianBound.no_count_match_of_count_sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6670/6687] Replayed ATUF_InformationGeometry
+info: ././././ATUF_InformationGeometry.lean:162:0: 'ATUF.InformationGeometry.difference_mass_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_InformationGeometry.lean:163:0: 'ATUF.InformationGeometry.occupancy_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_InformationGeometry.lean:164:0: 'ATUF.InformationGeometry.normalized_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_InformationGeometry.lean:165:0: 'ATUF.InformationGeometry.independentMGF_eq_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_InformationGeometry.lean:166:0: 'ATUF.InformationGeometry.reciprocal_eq_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_InformationGeometry.lean:167:0: 'ATUF.InformationGeometry.partition_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_InformationGeometry.lean:168:0: 'ATUF.InformationGeometry.three_point_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_InformationGeometry.lean:169:0: 'ATUF.InformationGeometry.hasDerivAt_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_InformationGeometry.lean:170:0: 'ATUF.InformationGeometry.hasDerivAt_firstMoment' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_InformationGeometry.lean:171:0: 'ATUF.InformationGeometry.hasDerivAt_log_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_InformationGeometry.lean:172:0: 'ATUF.InformationGeometry.hasDerivAt_log_partition_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_InformationGeometry.lean:173:0: 'ATUF.InformationGeometry.fisher_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_InformationGeometry.lean:174:0: 'ATUF.InformationGeometry.finite_log_partition_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_InformationGeometry.lean:175:0: 'ATUF.InformationGeometry.finite_log_partition_equilibrium' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_InformationGeometry.lean:176:0: 'ATUF.InformationGeometry.pullback_det_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6671/6687] Replayed ATUF_ModularSector
+info: ././././ATUF_ModularSector.lean:97:0: 'ATUF.ModularSector.gram_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_ModularSector.lean:98:0: 'ATUF.ModularSector.gram_rectangular' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_ModularSector.lean:99:0: 'ATUF.ModularSector.gram_cycleT' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_ModularSector.lean:100:0: 'ATUF.ModularSector.gram_cycleS' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_ModularSector.lean:101:0: 'ATUF.ModularSector.gramAdj_mul_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_ModularSector.lean:102:0: 'ATUF.ModularSector.gramTangent_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_ModularSector.lean:103:0: 'ATUF.ModularSector.gramTangent_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_ModularSector.lean:104:0: 'ATUF.ModularSector.square_rebase_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6672/6687] Replayed ATUF_NonlinearObservable
+info: ././././ATUF_NonlinearObservable.lean:233:0: 'ATUF.NonlinearObservable.splitResponse_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_NonlinearObservable.lean:234:0: 'ATUF.NonlinearObservable.splitResponse_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_NonlinearObservable.lean:235:0: 'ATUF.NonlinearObservable.factorLog_slope_at_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_NonlinearObservable.lean:236:0: 'ATUF.NonlinearObservable.splitResponse_same_slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_NonlinearObservable.lean:237:0: 'ATUF.NonlinearObservable.factorLog_curvature_at_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_NonlinearObservable.lean:238:0: 'ATUF.NonlinearObservable.splitResponse_curvature_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_NonlinearObservable.lean:239:0: 'ATUF.NonlinearObservable.factorLog_logscale_stiffness' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_NonlinearObservable.lean:240:0: 'ATUF.NonlinearObservable.splitResponse_logscale_stiffness_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ././././ATUF_NonlinearObservable.lean:241:0: 'ATUF.NonlinearObservable.unit_scale_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_NonlinearObservable.lean:242:0: 'ATUF.NonlinearObservable.calibrated_potential_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_NonlinearObservable.lean:243:0: 'ATUF.NonlinearObservable.calibrated_trace_discriminator' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_NonlinearObservable.lean:244:0: 'ATUF.NonlinearObservable.calibrated_ricci_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6673/6687] Replayed ATUF_PassiveSpectrum
+info: ././././ATUF_PassiveSpectrum.lean:53:0: 'ATUF.PassiveSpectrum.scaled_resolvent_unbounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_PassiveSpectrum.lean:54:0: 'ATUF.PassiveSpectrum.no_finite_mass_resolvent_match' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6674/6687] Replayed ATUF_Phase_891_Lean_Checkpoint
+info: ././././ATUF_Phase_891_Lean_Checkpoint.lean:113:0: 'ATUF.normalized_curvature_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_Phase_891_Lean_Checkpoint.lean:114:0: 'ATUF.central_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_Phase_891_Lean_Checkpoint.lean:115:0: 'ATUF.static_curvature_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_Phase_891_Lean_Checkpoint.lean:116:0: 'ATUF.reciprocal_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6675/6687] Replayed ATUF_PrimitiveCycleSpectrum
+info: ././././ATUF_PrimitiveCycleSpectrum.lean:140:0: 'ATUF.PrimitiveCycleSpectrum.gcd_scaleCycle' depends on axioms: [propext]
+info: ././././ATUF_PrimitiveCycleSpectrum.lean:141:0: 'ATUF.PrimitiveCycleSpectrum.primitiveCycleEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_PrimitiveCycleSpectrum.lean:142:0: 'ATUF.PrimitiveCycleSpectrum.shapeQ_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_PrimitiveCycleSpectrum.lean:143:0: 'ATUF.PrimitiveCycleSpectrum.shapeQ_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_PrimitiveCycleSpectrum.lean:144:0: 'ATUF.PrimitiveCycleSpectrum.shapeQ_cpow_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_PrimitiveCycleSpectrum.lean:145:0: 'ATUF.PrimitiveCycleSpectrum.cycle_sum_factorization' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_PrimitiveCycleSpectrum.lean:146:0: 'ATUF.PrimitiveCycleSpectrum.shape_partition_factorization' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6676/6687] Replayed ATUF_ProjectiveReadout
+info: ././././ATUF_ProjectiveReadout.lean:68:0: 'ATUF.ProjectiveReadout.equivariant_coordinate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_ProjectiveReadout.lean:69:0: 'ATUF.ProjectiveReadout.squared_amplitude' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_ProjectiveReadout.lean:70:0: 'ATUF.ProjectiveReadout.probability_complement' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_ProjectiveReadout.lean:71:0: 'ATUF.ProjectiveReadout.interior_probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_ProjectiveReadout.lean:72:0: 'ATUF.ProjectiveReadout.odds_inverse_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_ProjectiveReadout.lean:73:0: 'ATUF.ProjectiveReadout.probability_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_ProjectiveReadout.lean:74:0: 'ATUF.ProjectiveReadout.fisher_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6677/6687] Replayed ATUF_QuantumSector
+info: ././././ATUF_QuantumSector.lean:128:0: 'ATUF.QuantumSector.evolution_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_QuantumSector.lean:129:0: 'ATUF.QuantumSector.evolution_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_QuantumSector.lean:130:0: 'ATUF.QuantumSector.evolution_adjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_QuantumSector.lean:131:0: 'ATUF.QuantumSector.evolution_unitary' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_QuantumSector.lean:132:0: 'ATUF.QuantumSector.evolution_inner_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_QuantumSector.lean:133:0: 'ATUF.QuantumSector.compressed_isHermitian' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_QuantumSector.lean:134:0: 'ATUF.QuantumSector.compressed_commutes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_QuantumSector.lean:135:0: 'ATUF.QuantumSector.compressed_preserves_sector' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_QuantumSector.lean:136:0: 'ATUF.QuantumSector.no_nonzero_scalar_commutator' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_QuantumSector.lean:137:0: 'ATUF.QuantumSector.calibratedFrequency_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_QuantumSector.lean:138:0: 'ATUF.QuantumSector.occupationEnergy_strictMono' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_QuantumSector.lean:139:0: 'ATUF.QuantumSector.oscillatorHamiltonian_isHermitian' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_QuantumSector.lean:140:0: 'ATUF.QuantumSector.calibratedOscillator_preserves_inner_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [6678/6687] Replayed ATUF_ShapeResponse
+info: ././././ATUF_ShapeResponse.lean:27:0: 'ATUF.ShapeResponse.shape_legendre' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_ShapeResponse.lean:28:0: 'ATUF.ShapeResponse.shape_casimir_bracket_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6679/6687] Replayed ATUF_TraceReconstruction
+info: ././././ATUF_TraceReconstruction.lean:51:0: 'ATUF.TraceReconstruction.traceForce_integratingFactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_TraceReconstruction.lean:52:0: 'ATUF.TraceReconstruction.potential_eqOn_of_traceForce_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6680/6687] Replayed ATUF_XiBridge
+info: ././././ATUF_XiBridge.lean:151:0: 'ATUF.XiBridge.spectralProduct_multipliable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_XiBridge.lean:152:0: 'ATUF.XiBridge.spectralProduct_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_XiBridge.lean:153:0: 'ATUF.XiBridge.reciprocalKernel_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_XiBridge.lean:154:0: 'ATUF.XiBridge.reciprocalKernel_eq_normalizedProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_XiBridge.lean:155:0: 'ATUF.XiBridge.normalizedProduct_lt_spectralProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_XiBridge.lean:156:0: 'ATUF.XiBridge.canonicalFactors_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_XiBridge.lean:157:0: 'ATUF.XiBridge.reciprocalKernel_eq_xiQuotient_of_paired' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6682/6687] Built ATUF_Metric
+info: ././././ATUF_Metric.lean:30:0: 'ATUF.Metric.spherical_curvature_interface' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6683/6687] Replayed ATUF_RecoveryFromLog
+info: ././././ATUF_RecoveryFromLog.lean:31:0: 'ATUF.RecoveryFromLog.logResponse_multiplicity_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [6684/6687] Built ATUF
+ℹ [6685/6687] Replayed ATUF_TraceSpectrum
+info: ././././ATUF_TraceSpectrum.lean:37:0: 'ATUF.TraceSpectrum.multiplicity_eq_of_calibrated_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_TraceSpectrum.lean:59:0: 'ATUF.TraceSpectrum.multiplicity_eq_of_cosh_calibrated_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6686/6687] Replayed ATUF_FisherRecovery
+info: ././././ATUF_FisherRecovery.lean:71:0: 'ATUF.FisherRecovery.logPartition_eqOn_of_fisher_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ATUF_FisherRecovery.lean:72:0: 'ATUF.FisherRecovery.multiplicity_eq_of_fisher_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully.
+Axiom reports checked: 193.
+Lean modules verified: 34.
+Build log: .lake/verify-lean.E6Fj5x

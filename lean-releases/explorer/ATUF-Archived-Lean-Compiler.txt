@@ -1,0 +1,249 @@
+Fresh compiler rerun of recovered archival modules
+Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source set: nine repaired archival files in work/recovered
+Fresh runs use cached dependency artifacts and compile each listed source independently.
+No superseded work/milestone drafts were included or changed.
+
+PASS ATUF_AdditionalChecks.lean
+PASS ATUF_InfiniteCoherence.lean
+PASS ATUF_JordanConstraints.lean
+PASS ATUF_OctupoleModes.lean
+PASS ATUF_STF_Dimension.lean
+PASS ATUF_Sevenfold_Audited_Fixed.lean
+PASS ATUF_Sevenfold_Final_Fixed.lean
+PASS ATUF_SharpCurvature.lean
+PASS ATUF_TiltedMomentBounds.lean
+
+Summary: 9 passed, 0 failed.
+Compiler diagnostics follow, including the original #print axioms output.
+
+--- ATUF_AdditionalChecks ---
+Source: ATUF_AdditionalChecks.lean
+aa9dd986465ce3572acad93f7183c104c4d7b302d37abc57174fca98f55567f6  ATUF_AdditionalChecks.lean
+'ATUF.AdditionalChecks.displacement' does not depend on any axioms
+'ATUF.AdditionalChecks.displacement_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.AdditionalChecks.displacement_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.AdditionalChecks.displacement_attained' depends on axioms: [propext]
+'ATUF.AdditionalChecks.kinetic_cancellation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.AdditionalChecks.obstruction_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Compiler exit: 0
+
+--- ATUF_InfiniteCoherence ---
+Source: ATUF_InfiniteCoherence.lean
+a2edaad1caf70af31ab81f9756c4720a100367f01052bfcadd47491a0cc489c9  ATUF_InfiniteCoherence.lean
+'ATUF.InfiniteCoherence.factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.InfiniteCoherence.attenuation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.InfiniteCoherence.summable_attenuation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.InfiniteCoherence.hasProd_norm_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.InfiniteCoherence.modulus_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.InfiniteCoherence.hasProd_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.InfiniteCoherence.coherence_modulus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.InfiniteCoherence.coherence_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.InfiniteCoherence.spectral_coherence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.InfiniteCoherence.tendsto_coherence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.InfiniteCoherence.tendsto_modulus' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Compiler exit: 0
+
+--- ATUF_JordanConstraints ---
+Source: ATUF_JordanConstraints.lean
+04fe6e89c9e1151ce6e493c6274f26b88696ae5ee2169a057d3e054252ab5423  ATUF_JordanConstraints.lean
+'ATUF.JordanConstraints.traceVelocities_momenta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.JordanConstraints.traceMomenta_velocities' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.JordanConstraints.jordan_kinetic_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.JordanConstraints.lapse_antisymmetry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.JordanConstraints.jordan_structure_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.JordanConstraints.scalaron_mass_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Compiler exit: 0
+
+--- ATUF_OctupoleModes ---
+Source: ATUF_OctupoleModes.lean
+dc85109985b7bd3cb5a5eb910eb17ed18559865c407787a74f34f579bc6b71ab  ATUF_OctupoleModes.lean
+'ATUF.OctupoleModes.angularGram_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Compiler exit: 0
+
+--- ATUF_STF_Dimension ---
+Source: ATUF_STF_Dimension.lean
+48e698dafa8b28231d055008dbef66b481e82e547eef0531c9b88ed85cccff60  ATUF_STF_Dimension.lean
+'ATUF.STFDimension.traceMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.STFDimension.cartesian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.STFDimension.finrank_octupole' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Compiler exit: 0
+
+--- ATUF_Sevenfold_Audited_Fixed ---
+Source: ATUF_Sevenfold_Audited_Fixed.lean
+5cfa44fc44cf1926730b5c2ddcc8896011316d6bbbaceac6cf73f44fad58fe6d  ATUF_Sevenfold_Audited_Fixed.lean
+'ATUF.Sevenfold.gate_seven_returns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Sevenfold.sevenfold_common_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Sevenfold.octupoleCoordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Sevenfold.nonlinear_response_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Sevenfold.transfer_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Sevenfold.finite_coherence_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Sevenfold.bell_above_classical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Sevenfold.sharp_curvature_inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Sevenfold.no_single_complex_channel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Sevenfold.nextSector' depends on axioms: [propext]
+'ATUF.Sevenfold.prevSector' depends on axioms: [propext]
+'ATUF.Sevenfold.next_ne_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Sevenfold.next_prev' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Sevenfold.prev_next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Sevenfold.gate' depends on axioms: [propext]
+'ATUF.Sevenfold.nexus' does not depend on any axioms
+'ATUF.Sevenfold.nexus_fixed' depends on axioms: [propext]
+'ATUF.Sevenfold.gate_fixed_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Sevenfold.gateSeven' depends on axioms: [propext]
+'ATUF.Sevenfold.gate_seven_returns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Sevenfold.eight_basis_states' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Sevenfold.weightedStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Sevenfold.phaseProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Sevenfold.weaveSeven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.ATUF_Sevenfold_Audited_Fixed.0.ATUF.Sevenfold.p0' depends on axioms: [propext]
+'_private.ATUF_Sevenfold_Audited_Fixed.0.ATUF.Sevenfold.p1' depends on axioms: [propext]
+'_private.ATUF_Sevenfold_Audited_Fixed.0.ATUF.Sevenfold.p2' depends on axioms: [propext]
+'_private.ATUF_Sevenfold_Audited_Fixed.0.ATUF.Sevenfold.p3' depends on axioms: [propext]
+'_private.ATUF_Sevenfold_Audited_Fixed.0.ATUF.Sevenfold.p4' depends on axioms: [propext]
+'_private.ATUF_Sevenfold_Audited_Fixed.0.ATUF.Sevenfold.p5' depends on axioms: [propext]
+'_private.ATUF_Sevenfold_Audited_Fixed.0.ATUF.Sevenfold.p6' depends on axioms: [propext]
+'ATUF.Sevenfold.sevenfold_common_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Sevenfold.phase_product_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Sevenfold.uniform_vector_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Sevenfold.TraceFree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Sevenfold.reconstruct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Sevenfold.coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Sevenfold.coordinates_reconstruct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Sevenfold.reconstruct_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Sevenfold.octupoleCoordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Sevenfold.transverse_hessian_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Sevenfold.sharp_curvature_inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Sevenfold.sharp_curvature_outer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Sevenfold.susceptibility_ceiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Sevenfold.nonlinear_response_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Sevenfold.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Sevenfold.transfer_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Sevenfold.absorb_state' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Sevenfold.transfer_preserves_component_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Sevenfold.no_injective_nexus_encoding' depends on axioms: [propext]
+'ATUF.Sevenfold.no_single_complex_channel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Sevenfold.coherenceSq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Sevenfold.coherence_factor_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Sevenfold.coherence_factor_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Sevenfold.finite_coherence_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Sevenfold.finite_coherence_at_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Sevenfold.finite_coherence_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Sevenfold.bell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Sevenfold.bell_squared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Sevenfold.bell_above_classical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Sevenfold.bell_at_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Sevenfold.bell_at_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Sevenfold.finite_arithmetic_bell_violation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Sevenfold.antisymmetric_self_bracket_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Compiler exit: 0
+
+--- ATUF_Sevenfold_Final_Fixed ---
+Source: ATUF_Sevenfold_Final_Fixed.lean
+813a8bbb1c9af03e770fd1643b8e38cee30b794c8bed6baf4f20cdf08a48fe4f  ATUF_Sevenfold_Final_Fixed.lean
+'ATUF.Sevenfold.gate_seven_returns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Sevenfold.sevenfold_common_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Sevenfold.octupoleCoordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Sevenfold.nonlinear_response_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Sevenfold.transfer_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Sevenfold.finite_coherence_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Sevenfold.bell_above_classical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Sevenfold.nextSector' depends on axioms: [propext]
+'ATUF.Sevenfold.prevSector' depends on axioms: [propext]
+'ATUF.Sevenfold.next_ne_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Sevenfold.next_prev' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Sevenfold.prev_next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Sevenfold.gate' depends on axioms: [propext]
+'ATUF.Sevenfold.nexus' does not depend on any axioms
+'ATUF.Sevenfold.nexus_fixed' depends on axioms: [propext]
+'ATUF.Sevenfold.gate_fixed_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Sevenfold.gateSeven' depends on axioms: [propext]
+'ATUF.Sevenfold.gate_seven_returns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Sevenfold.eight_basis_states' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Sevenfold.weightedStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Sevenfold.phaseProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Sevenfold.weaveSeven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.ATUF_Sevenfold_Final_Fixed.0.ATUF.Sevenfold.p0' depends on axioms: [propext]
+'_private.ATUF_Sevenfold_Final_Fixed.0.ATUF.Sevenfold.p1' depends on axioms: [propext]
+'_private.ATUF_Sevenfold_Final_Fixed.0.ATUF.Sevenfold.p2' depends on axioms: [propext]
+'_private.ATUF_Sevenfold_Final_Fixed.0.ATUF.Sevenfold.p3' depends on axioms: [propext]
+'_private.ATUF_Sevenfold_Final_Fixed.0.ATUF.Sevenfold.p4' depends on axioms: [propext]
+'_private.ATUF_Sevenfold_Final_Fixed.0.ATUF.Sevenfold.p5' depends on axioms: [propext]
+'_private.ATUF_Sevenfold_Final_Fixed.0.ATUF.Sevenfold.p6' depends on axioms: [propext]
+'ATUF.Sevenfold.sevenfold_common_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Sevenfold.phase_product_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Sevenfold.uniform_vector_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Sevenfold.TraceFree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Sevenfold.reconstruct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Sevenfold.coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Sevenfold.coordinates_reconstruct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Sevenfold.reconstruct_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Sevenfold.octupoleCoordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Sevenfold.transverse_hessian_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Sevenfold.susceptibility_ceiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Sevenfold.nonlinear_response_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Sevenfold.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Sevenfold.transfer_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Sevenfold.absorb_state' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Sevenfold.transfer_preserves_component_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Sevenfold.no_injective_nexus_encoding' depends on axioms: [propext]
+'ATUF.Sevenfold.coherenceSq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Sevenfold.coherence_factor_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Sevenfold.coherence_factor_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Sevenfold.finite_coherence_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Sevenfold.finite_coherence_at_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Sevenfold.finite_coherence_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Sevenfold.bell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Sevenfold.bell_squared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Sevenfold.bell_above_classical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Sevenfold.bell_at_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Sevenfold.bell_at_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Sevenfold.finite_arithmetic_bell_violation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.Sevenfold.antisymmetric_self_bracket_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Compiler exit: 0
+
+--- ATUF_SharpCurvature ---
+Source: ATUF_SharpCurvature.lean
+bd89bdfac14486131d38bfb1f655e5d2333165b6f576bfd538082e0ee4ea5888  ATUF_SharpCurvature.lean
+'ATUF.SharpCurvature.HasPositiveEvenSeries' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.SharpCurvature.series_one_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.SharpCurvature.positive_series_interpolate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.SharpCurvature.xi_half_rational_barrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.SharpCurvature.xi_three_rational_barrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.SharpCurvature.eta_half_rational_barrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.SharpCurvature.xi_endpoint_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.SharpCurvature.KernelBounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.SharpCurvature.stiffness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.SharpCurvature.stiffness_strict_of_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.SharpCurvature.stiffness_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.SharpCurvature.stiffness_strict_away_from_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.SharpCurvature.strain_second_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.SharpCurvature.strain_unique_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.SharpCurvature.series_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.SharpCurvature.derivative_of_even_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.SharpCurvature.derivative_of_odd_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.SharpCurvature.log_strain_unique_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.SharpCurvature.log_strain_minimum_from_moment_derivatives' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+Compiler exit: 0
+
+--- ATUF_TiltedMomentBounds ---
+Source: ATUF_TiltedMomentBounds.lean
+1bd370a4104b022b42872fa2699f866971a1ddc7bea8c96e6b36120c83e0899f  ATUF_TiltedMomentBounds.lean
+'ATUF.TiltedMomentBounds.moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.TiltedMomentBounds.pair_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.TiltedMomentBounds.sinh_moment_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.TiltedMomentBounds.tilted_variance_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATUF.TiltedMomentBounds.log_second_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Compiler exit: 0
