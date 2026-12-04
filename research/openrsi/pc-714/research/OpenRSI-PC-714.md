@@ -107,7 +107,9 @@ Expanding the cosine under the integral gives $F(a)=\tfrac13-a^2/30+a^4/840+O(a^
 
 ## Relation to prior work and the official target
 
-The initial fields satisfy $u_-(0,X)=-u_+(0,X+(\pi,0,\pi))$. The phase choice realizes the established velocity-reversal mechanism. Quadratic statistics survive reversal, while the cubic contribution to their initial derivative changes sign. The Kármán–Howarth equation already exhibits the role of third-order correlations in homogeneous isotropic turbulence. Reversal and the associated energy-transfer response have been studied in direct numerical simulations, including isotropic settings. The contribution here is the explicit smooth three-mode calculation and the displayed ensemble average. Priority for these particular formulas is unclaimed. [Kármán and Howarth (1938)](https://doi.org/10.1098/rspa.1938.0013) · [Fang et al.](https://arxiv.org/abs/1112.0659) · [Liu et al. (2021)](https://doi.org/10.1007/s10483-021-2767-7)
+The initial fields satisfy $u_-(0,X)=-u_+(0,X+(\pi,0,\pi))$. The phase choice realizes the established velocity-reversal mechanism. Quadratic statistics survive reversal, while the cubic contribution to their initial derivative changes sign. The Kármán–Howarth equation already exhibits the role of third-order correlations in homogeneous isotropic turbulence. Reversal and the associated energy-transfer response have been studied in direct numerical simulations, including isotropic settings. [Kármán and Howarth (1938)](https://doi.org/10.1098/rspa.1938.0013) · [Fang et al.](https://arxiv.org/abs/1112.0659) · [Liu et al. (2021)](https://doi.org/10.1007/s10483-021-2767-7)
+
+Kang, Protas, and Bustamante express the three-dimensional spectral energy flux as a sum of cubic Fourier products and make its triad-phase dependence explicit in §3.2.2, Eqs. (25) and (29). Biferale, Buzzicotti, and Linkmann give the two-dimensional, three-component equations with a passive out-of-plane velocity in Eq. (2) and its Fourier triad equation in Appendix B, Eq. (B4). Here the in-plane flow is the shear $A(t,z)e_x$ and the passive component is $B(t,x,z)e_y$. The contribution is the explicit periodic three-mode covariance calculation, the longitudinal derivative formula $F(r)-F(\sqrt{2}r)$ for the homogeneous isotropic ensemble that is nonergodic under translations, and the conditional Lean theorem stated below. Priority for these particular formulas is unclaimed. [Kang, Protas, and Bustamante (2021)](https://arxiv.org/html/2105.09425v1#S3.SS2.SSS2) · [Biferale, Buzzicotti, and Linkmann (2017)](https://arxiv.org/pdf/1706.02371#page=15)
 
 One signed observation separates the two initial states even after a translation. With Fourier convention $\widehat f(k)=\langle f(\xi)e^{-ik\cdot\xi}\rangle$, the product $\widehat A(0,1)\widehat B(1,0)\overline{\widehat B(1,1)}$ is $-is/8$. The translation phases cancel because $(0,1)+(1,0)=(1,1)$. This cubic observation retains the sign that the initial covariance loses.
 
@@ -115,6 +117,17 @@ OpenRSI PC-714 calls for a controlled high-Reynolds-number reduction from Navier
 
 ## Formal statement and replay
 
-`ATUF.PC714.periodic_layered_covariance_split` is the Lean statement for solutions supplied by the analytic construction. Its hypotheses give the initial data, the layered equations at zero, and continuous right time derivatives. It checks equality of the full matrix of normalized integrals, and evaluates the actual right time derivatives of the covariance trace. The proof of smooth Navier–Stokes existence and the homogeneous isotropic extension are analytic.
+`ATUF.PC714.periodic_layered_covariance_split` assumes $\nu>0$ and two layered fields with the specified initial data for $s=+1$ and $s=-1$. Their pointwise right derivatives at zero satisfy the layered heat equation for $A$ and the advection–diffusion equation for $B$. Each component and its time derivative are jointly continuous on $t\ge 0$, with the specified pointwise time derivative taken within $[0,\infty)$. Under these hypotheses, Lean proves equality of the full normalized initial covariance tensor at every separation and computes the right time derivatives of its trace at $(0,0,\pi)$. The analytic argument constructs the smooth layered Navier–Stokes solutions and gives the homogeneous isotropic extension. [Lean theorem](../ATUF_PC714.lean)
 
-Run `review/verify-pc714.sh EXPECTED_COMMIT LOG_DIRECTORY` from the pinned checkout with Lean and Lake on `PATH`. The script builds `ATUF_PC714`, checks the Mathlib and transitive dependency revisions against the manifest, prints the scoped theorem, and audits its axioms. The `ATUF` default library also imports the module.
+From the root of a clean repository checkout, have Git, Python 3.9 or later, Bash, and elan available. The initial pinned dependency installation uses network access. The standalone README gives the steps for checking the package hashes, installing Lean 4.19.0, and capturing the verification transcript. [Standalone README](../README.md) · [elan installation](https://lean-lang.org/install/)
+
+```bash
+cd research/openrsi/pc-714
+sha256sum -c SHA256SUMS.txt
+elan toolchain install leanprover/lean4:v4.19.0
+set -o pipefail
+bash verify.sh 2>&1 | tee check_output-replay.txt
+python3 -I review-periodic-fourier.py
+```
+
+The script runs the default Lake build and the named `ATUF_PC714` build, checks the pinned Mathlib v4.19.0 and transitive dependency revisions against the manifest, and prints the theorem and axiom audit. The optional isotropic arithmetic replay uses SymPy 1.14.0.
