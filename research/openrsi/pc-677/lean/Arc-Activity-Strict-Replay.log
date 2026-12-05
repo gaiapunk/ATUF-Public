@@ -1,0 +1,7 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Pinned Mathlib source commit fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+ce3593b4ee172b03ab53a2e3fbcef282fda0aa95e8e6229dc309dad6938863ab  PC677CriticalArcActivity.lean
+b7751fe3668ea7272e676c0f5afd057df191a78b3e688b5fdf1065e5d92c1bf7  replay_arc_activity.sh
+'PC677.Modern.criticalArc_normalized_nullrow_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC677.Modern.criticalArc_projection_pairing_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+Strict build and fresh import reproduced both standard-axiom audits.
