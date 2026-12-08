@@ -1,0 +1,15 @@
+utc=2026-12-08T06:58:25Z
+Linux 6.18.64 x86_64
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)
+Physlib 4a0b4acf65e13854b5c99a167749d295f849c958
+Mathlib 56a005855ea17e0b0958f73ec801ae140b0a1679
+91f3520d30951ab470b924694b012ff63854df8199a78457e89f6134d4cc0593  /opt/lean-env/bin/opb-bwrap
+142dfd13688087f83323ed8108ce1afa49305a4561b3467660bfc6e6e8b09f76  /opt/rsi-isolate/rsi_isolate.py
+6ddd71e0fc01e53e359819d158ed8e6c32dd91abf5d1db070aab1e6b7ea0b704  /opt/rsi-isolate/judge_isolation.py
+1500e71fc9fa5d0c2905c0d85d9bf499670c7c4620243b992c58dc8baf968ce1  /tests/verifier/check.py
+1fb77fe49a4d19c2e6c18188fcd9015963c399df35800f12de4159e0507b96e9  /tests/run_check.py
+9309cd38e4b61abad98f53605a1e89dab5597ca1202024c858cd5a56a1adf3c1  /tests/test.sh
+isolation={"fallback": "none", "landlock_abi": 0, "mode": "uid"}
+worker={"affinity": [0, 1, 2, 3, 4], "cgroup_v2": {"cpu.max": "400000 100000", "cpuset.cpus.effective": "0-4", "memory.max": "17179869184", "memory.swap.max": "max", "pids.max": "max"}, "dependency_mount_read_only": true, "lake_jobs": null, "lean_coordinator_threads_env": null, "online_cpu_count": 5}
+sandbox={"gid": 62000, "inet_socket_denied": true, "lean_num_threads": "4", "online_cpu_count": 5, "protected_logs_unsearchable": true, "protected_verifier_unreadable": true, "uid": 62000}

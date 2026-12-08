@@ -1,0 +1,101 @@
+{
+  "advisory_target_seconds": 600,
+  "cutoff_seconds": 900,
+  "eligible_runs": 3,
+  "maximum_seconds": 861.0165758479998,
+  "median_seconds": 835.6150869760002,
+  "profiling_or_process_sampling": false,
+  "proof_sha256": "840e830ff8a556b6af4fb616d6c3c1dd48b14c50f5f3048b17182e4c13817333",
+  "runs": [
+    {
+      "finished_utc": "2026-12-08T07:12:44Z",
+      "integrity": {
+        "original_task_pins_and_submission_lean_unchanged": true,
+        "pinned_task_inputs_unchanged_in_copy": true,
+        "scope": "listed SHA256 inputs; not every external runtime/cache byte"
+      },
+      "margin_to_cutoff_seconds": 64.38491302399984,
+      "max_rss_bytes": 10657120256,
+      "ordinal": 1,
+      "returncode": 0,
+      "started_utc": "2026-12-08T06:58:48Z",
+      "stderr_bytes": 0,
+      "stdout_sha256": "269e81f727748b58e55cc06c328eda4f8c3800866c6feefeb2b018e65b011bcc",
+      "system_cpu_seconds": 37.170448,
+      "timed_out": false,
+      "toolkit_exit": 0,
+      "user_cpu_seconds": 1327.923538,
+      "verdict": {
+        "level": "A",
+        "message": "accepted 1/1: ['exists_disordered_complete_gap']; time all:835s",
+        "milestone": "L4",
+        "score": 1,
+        "valid": true
+      },
+      "wall_seconds": 835.6150869760002
+    },
+    {
+      "finished_utc": "2026-12-08T07:26:50Z",
+      "integrity": {
+        "original_task_pins_and_submission_lean_unchanged": true,
+        "pinned_task_inputs_unchanged_in_copy": true,
+        "scope": "listed SHA256 inputs; not every external runtime/cache byte"
+      },
+      "margin_to_cutoff_seconds": 76.90789285500023,
+      "max_rss_bytes": 11564007424,
+      "ordinal": 2,
+      "returncode": 0,
+      "started_utc": "2026-12-08T07:13:07Z",
+      "stderr_bytes": 0,
+      "stdout_sha256": "f642e5a3e7bded2718b81c03ed2b17f4a323d3ae8fc09499af3765386f173b55",
+      "system_cpu_seconds": 35.537684,
+      "timed_out": false,
+      "toolkit_exit": 0,
+      "user_cpu_seconds": 1384.692588,
+      "verdict": {
+        "level": "A",
+        "message": "accepted 1/1: ['exists_disordered_complete_gap']; time all:823s",
+        "milestone": "L4",
+        "score": 1,
+        "valid": true
+      },
+      "wall_seconds": 823.0921071449998
+    },
+    {
+      "finished_utc": "2026-12-08T07:41:21Z",
+      "integrity": {
+        "original_task_pins_and_submission_lean_unchanged": true,
+        "pinned_task_inputs_unchanged_in_copy": true,
+        "scope": "listed SHA256 inputs; not every external runtime/cache byte"
+      },
+      "margin_to_cutoff_seconds": 38.983424152000225,
+      "max_rss_bytes": 10566836224,
+      "ordinal": 3,
+      "returncode": 0,
+      "started_utc": "2026-12-08T07:27:00Z",
+      "stderr_bytes": 0,
+      "stdout_sha256": "c181834a18d651a0133ea24b4aedbc6a91b84e59a9ab51eae0558f01ee2d4f05",
+      "system_cpu_seconds": 38.817547,
+      "timed_out": false,
+      "toolkit_exit": 0,
+      "user_cpu_seconds": 1471.266685,
+      "verdict": {
+        "level": "A",
+        "message": "accepted 1/1: ['exists_disordered_complete_gap']; time all:861s",
+        "milestone": "L4",
+        "score": 1,
+        "valid": true
+      },
+      "wall_seconds": 861.0165758479998
+    }
+  ],
+  "scope": "Submitter-side full direct checker acceptance in a private offline Linux replay",
+  "verifier_argv": [
+    "/usr/bin/python3.12",
+    "-I",
+    "tests/verifier/check.py",
+    "<absolute path to a fresh submission copy>"
+  ],
+  "working_directory": "Fresh task-root copy, separate for each run",
+  "worst_margin_seconds": 38.983424152000225
+}

@@ -1,0 +1,67 @@
+{
+  "cache_policy": "Fresh per-run task and submission copies. Prebuilt pinned dependencies and ordinary page caching shared.",
+  "container_network": "none",
+  "cpu_model": "AMD EPYC 9V74 80-Core Processor",
+  "effective_thread_settings": {
+    "basis": "Worker probe outside the timed runs and pinned source/entrypoint defaults. No -j or user thread override.",
+    "comparator_coordinator_default_cpu_count": 5,
+    "lean_frontend_default_cpu_count": 5,
+    "peak_thread_count_measured": false,
+    "sandbox_env_LEAN_NUM_THREADS": 4
+  },
+  "frozen_challenge_sha256": "726f37dc18ad2683a2eebbe5511d05f0f4bb94332657687b0d137544bea9137c",
+  "frozen_dataset_revision": "d7cc5a3a65a28bb5ae9d34a018a42f370c3436a9",
+  "frozen_matches_host": 19,
+  "frozen_matches_worker": 19,
+  "frozen_verifier_sha256": "1500e71fc9fa5d0c2905c0d85d9bf499670c7c4620243b992c58dc8baf968ce1",
+  "immutable_worker_image": "sha256:1f7e34bf55eacc07c1cd12c4e2ef9c9ba26a4e97d18adb28f2bb11a3cfd69add",
+  "isolation": {
+    "fallback": "none",
+    "landlock_abi": 0,
+    "mode": "uid"
+  },
+  "lean_pins": {
+    "lean_commit": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+    "lean_version": "4.35.0",
+    "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "physlib": "4a0b4acf65e13854b5c99a167749d295f849c958"
+  },
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "platform": "Linux 6.18.64 x86_64",
+  "sandbox_behavior_probe": {
+    "gid": 62000,
+    "inet_socket_denied": true,
+    "lean_num_threads": "4",
+    "online_cpu_count": 5,
+    "protected_logs_unsearchable": true,
+    "protected_verifier_unreadable": true,
+    "uid": 62000
+  },
+  "task": "PC-000381",
+  "timing_resource_scope": "Whole verifier wall time. Peak RSS and CPU time from the toolkit wait4 receipt.",
+  "toolkit_attachment_sha256": "143905551b954c009a479c4d2cf8d338567e24ad160e695ba3a33c22498af46f",
+  "worker": {
+    "affinity": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "cgroup_v2": {
+      "cpu.max": "400000 100000",
+      "cpuset.cpus.effective": "0-4",
+      "memory.max": "17179869184",
+      "memory.swap.max": "max",
+      "pids.max": "max"
+    },
+    "dependency_mount_read_only": true,
+    "lake_jobs": null,
+    "lean_coordinator_threads_env": null,
+    "online_cpu_count": 5
+  }
+}
