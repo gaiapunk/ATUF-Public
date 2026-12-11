@@ -25,6 +25,10 @@ The response is unchanged under `χ ↦ 1/χ`, with its minimum at the balance p
 
 [Research record for ATUF 1–5](research/ATUF-Theory-Threads.md) · Source coverage, bounded arithmetic checks, and links to the released proofs.
 
+## Riemann hypothesis research
+
+[RH status and proof attribution](research/Riemann-Hypothesis-Status.md) records the external Lean result and where ATUF’s independent arithmetic research stands.
+
 ## Reproduce the formal checks
 
 Open the [verification instructions](lean/README.md) and run from the `lean/` directory: `sh verify-lean.sh` with `elan`, Git, and network access for the initial dependency installation. The bundle includes 34 Lean modules, the pinned toolchain and dependencies, and build and axiom-audit records that distinguish fresh compilation from replay.
